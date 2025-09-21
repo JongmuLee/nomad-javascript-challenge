@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('./assets/mountain.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.login-container {
+    padding: 4rem;
+    display: flex;
+    width: 35rem;
+    height: 45rem;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border-radius: 30px;
+}
+
+.login-container i {
+    margin-bottom: 3rem;
+    font-size: 9rem;
+    color: #000;
+}
+
+.login-container p {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.login-container input {
+    margin-bottom: 1.5rem;
+    padding: 0 1rem;
+    width: 25rem;
+    height: 3.5rem;
+    border: 0;
+    border-radius: 3px;
+}
+
+.login-container button {
+    margin-top: 2rem;
+    width: 15rem;
+    height: 3.5rem;
+    background-color: #000;
+    color: #fff;
+    border: 0;
+    border-radius: 3px;
+}
+
+.login-container button:hover {
+    background-color: #222;
+}
+
+.logged-in-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('./assets/mountain.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.logged-in-container {
+    width: 120rem;
+    height: 55rem;
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    grid-template-rows: 2fr 3fr;
+    grid-template-areas:
+        'clock todo'
+        'weather todo';
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border-radius: 30px;
+}
+
+.logged-in-container .clock {
+    grid-area: clock;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logged-in-container .clock-display {
+    font-size: 8rem;
+    font-weight: 600;
+    color: #000;
+}
+
+.logged-in-container .weather {
+    grid-area: weather;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.logged-in-container .weather .city {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.logged-in-container .weather .temperature {
+    margin-bottom: 8rem;
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.logged-in-container .todo {
+    padding: 3rem 4rem;
+    grid-area: todo;
+    text-decoration: none;
+}
+
+.logged-in-container .todo-input-box {
+    display: flex;
+    gap: 1rem;
+}
+
+.logged-in-container input {
+    padding: 0 0.5rem;
+    width: 30rem;
+    height: 2.5rem;
+    border: 0;
+    border-radius: 3px;
+}
+
+.logged-in-container button {
+    width: 5rem;
+    height: 2.5rem;
+    background-color: #000;
+    color: #fff;
+    border: 0;
+    border-radius: 3px;
+}
+
+.logged-in-container ul {
+    width: 100%;
+    list-style: none;
+}
+
+.logged-in-container ul li {
+    display: flex;
+    margin-top: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.logged-in-container ul li p {
+    margin-right: 1rem;
+    padding: 0 0.5rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.logged-in-container ul li button {
+    width: 5rem;
+}
+
+.hidden {
+    display: none;
+}

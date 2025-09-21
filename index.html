@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nomad Challenge</title>
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="login-page">
+        <div class="login-container">
+            <i class='bx  bxs-user'></i>
+            <p>
+                ID
+            </p>
+            <input class="id-input" type="text" placeholder="ex) admin">
+            <p>
+                PW
+            </p>
+            <input class="password-input" type="number" placeholder="ex) 1234">
+            <button id="login-button">
+                LOGIN
+            </button>
+        </div>
+    </div>
+    <div class="logged-in-page hidden">
+        <div class="logged-in-container">
+            <div class="clock">
+                <div class="clock-display"></div>
+            </div>
+            <div class="weather">
+                <div class="city"></div>
+                <div class="temperature"></div>
+            </div>
+            <div class="todo">
+                <div class="todo-input-box">
+                    <input id="todo-input" type="text" placeholder="할 일을 입력하세요" />
+                    <button id="todo-button">추가</button>
+                </div>
+                <ul id="todo-list"></ul>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+    <script src="clock.js"></script>
+</body>
+
+</html>
